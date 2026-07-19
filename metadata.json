@@ -1,0 +1,6 @@
+{
+  "name": "인생네컷 포토부스",
+  "description": "웹캠을 이용해 3초 간격으로 6장의 사진과 영상을 촬영하고, 그 중 4장을 선택해 1x4 또는 2x2 그리드로 인화 및 움직이는 동영상으로 다운로드할 수 있는 인생네컷 프로그램입니다.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
